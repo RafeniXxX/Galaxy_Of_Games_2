@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/UsuarioDAO.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/ClienteDAO.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/PedidoDAO.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Telas/TelaCadastroPedido.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Telas/TelaCadastroProduto.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/AtendenteDAO.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Telas/TelaLogin.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/Conexao.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/Atendente.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Telas/TelaCadastroCliente.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Telas/TelaCadastroUsuario.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/Cliente.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Telas/TelaMenu.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/FornecedorDAO.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/Pedido.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/Usuario.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Telas/TelaCadastroFornecedor.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/Produto.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/ProdutoDAO.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Dados/Fornecedor.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/GalaxyMain.java</file>
+            <file>file:/C:/Users/Familia/Documents/NetBeansProjects/GalaxyOfGames2.0/src/Telas/TelaCadastroAtendente.java</file>
+        </group>
+    </open-files>
+</project-private>
